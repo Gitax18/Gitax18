@@ -22,9 +22,9 @@ I build the parts that sit behind an API: **Go services on Postgres, job queues,
       <a href="https://readmely.gitanshu.me">Try it</a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Gitax18/gobank">gobank</a></h4>
-      Banking REST API with JWT auth, accounts and money transfers.<br/><br/>
-      <code>Go</code> <code>Fiber</code> <code>Postgres</code> <code>JWT</code>
+      <h4><a href="https://github.com/Gitax18/tally">tally</a></h4>
+      Self-hosted web analytics with no cookies and no stored IPs. One script tag per site, an 807-byte tracker, and a private dashboard.<br/><br/>
+      <code>Go</code> <code>Postgres</code> <code>Next.js</code> <code>Heroku</code> <code>Vercel</code>
     </td>
   </tr>
   <tr>
