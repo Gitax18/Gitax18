@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Gitanshu Sankhla, Go backend and AI developer</title>
+  <desc id="d">A git graph: won the Docker AI/ML Hackathon in 2023, top 100 at HackHazards in 2025, launched gitanshu.me in 2026, and a readmely branch where HEAD points to the project being built now.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .ink { fill: #f4efe6; }
+    .dim { fill: #a59fbf; }
+    .main { fill: none; stroke: #ff9e64; stroke-width: 4; stroke-linecap: round;
+      stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s ease-out forwards; }
+    .branch { fill: none; stroke: #7dd3fc; stroke-width: 4; stroke-linecap: round;
+      stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 0.7s ease-out 1.35s forwards; }
+    .commit { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop 0.45s ease-out forwards; }
+    .label { opacity: 0; animation: fade 0.5s ease-out forwards; }
+    .d1 { animation-delay: 0.25s; } .d2 { animation-delay: 0.7s; } .d3 { animation-delay: 1.15s; } .d4 { animation-delay: 1.95s; }
+    .ring { fill: none; stroke: #7dd3fc; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center;
+      animation: ring 2.4s ease-out 2.4s infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pop { 0% { opacity: 0; transform: scale(0.2); } 70% { opacity: 1; transform: scale(1.25); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes ring { 0% { opacity: 0.9; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+    @media (prefers-reduced-motion: reduce) {
+      .main, .branch { animation: none; stroke-dashoffset: 0; }
+      .commit, .label { animation: none; opacity: 1; }
+      .ring { animation: none; }
+    }
+  </style>
+
+  <rect width="1000" height="320" rx="18" fill="#161226"/>
+
+  <!-- Name and role -->
+  <text x="52" y="86" class="sans ink" font-size="46" font-weight="800" letter-spacing="-1">Gitanshu Sankhla</text>
+  <text x="54" y="120" class="mono dim" font-size="16">Go backend &amp; AI developer</text>
+
+  <!-- Portfolio pointer -->
+  <text x="948" y="62" class="mono dim" font-size="13" text-anchor="end">full story at</text>
+  <text x="948" y="88" class="mono" font-size="20" font-weight="700" fill="#7dd3fc" text-anchor="end">gitanshu.me ↗</text>
+
+  <!-- Graph -->
+  <path class="main" pathLength="1" d="M52 228 H700"/>
+  <path class="branch" pathLength="1" d="M595 228 C 665 228, 675 170, 745 170 H 830"/>
+
+  <circle class="commit d1" cx="150" cy="228" r="9" fill="#161226" stroke="#ff9e64" stroke-width="4"/>
+  <circle class="commit d2" cx="375" cy="228" r="9" fill="#161226" stroke="#ff9e64" stroke-width="4"/>
+  <circle class="commit d3" cx="595" cy="228" r="9" fill="#161226" stroke="#ff9e64" stroke-width="4"/>
+  <circle class="ring" cx="830" cy="170" r="10"/>
+  <circle class="commit d4" cx="830" cy="170" r="10" fill="#7dd3fc"/>
+
+  <g class="label d1" text-anchor="middle">
+    <text x="150" y="264" class="mono dim" font-size="13">2023</text>
+    <text x="150" y="286" class="sans ink" font-size="16" font-weight="600">Won Docker AI/ML Hackathon</text>
+    <text x="150" y="306" class="sans dim" font-size="14">with ReadmeAI</text>
+  </g>
+  <g class="label d2" text-anchor="middle">
+    <text x="375" y="264" class="mono dim" font-size="13">2025</text>
+    <text x="375" y="286" class="sans ink" font-size="16" font-weight="600">HackHazards top 100</text>
+    <text x="375" y="306" class="sans dim" font-size="14">with Docomate AI</text>
+  </g>
+  <g class="label d3" text-anchor="middle">
+    <text x="595" y="264" class="mono dim" font-size="13">2026</text>
+    <text x="595" y="286" class="sans ink" font-size="16" font-weight="600">Launched gitanshu.me</text>
+    <text x="595" y="306" class="sans dim" font-size="14">portfolio</text>
+  </g>
+  <g class="label d4">
+    <rect x="858" y="157" width="66" height="26" rx="13" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+    <text x="891" y="175" class="mono" font-size="13" font-weight="700" fill="#7dd3fc" text-anchor="middle">HEAD</text>
+    <text x="830" y="214" class="sans ink" font-size="16" font-weight="600" text-anchor="middle">Readmely</text>
+    <text x="830" y="234" class="sans dim" font-size="14" text-anchor="middle">building now</text>
+  </g>
+</svg>
