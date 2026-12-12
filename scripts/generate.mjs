@@ -38,7 +38,7 @@ function staticArt() {
 
   const tiles = [
     { name: 'readmely', fill: '#7CC8FF', lines: ['Paste a repo link. Get a', 'README, diagrams and', 'context for AI tools.'], big: '3', noteX: 56, note: ['outputs from', 'one repo link'], stack: 'Go, Python, Next.js, Postgres' },
-    { name: 'tally', fill: '#FFD23F', lines: ['Web analytics you host', 'yourself. No cookies,', 'no stored IP addresses.'], big: '807 B', noteX: 178, note: ['tracking script,', 'gzipped'], stack: 'Go, Postgres, Next.js' },
+    { name: 'tally', fill: '#FFD23F', lines: ['Web analytics you host', 'yourself. No cookies,', 'no stored IP addresses.'], big: '807', noteX: 112, note: ['bytes of tracking', 'script, gzipped'], stack: 'Go, Postgres, Next.js' },
     { name: 'trackcode', fill: '#5EE6A8', lines: ['One DSA problem a day', 'with friends, on a shared', 'streak board.'], big: '5 min', noteX: 178, note: ['between checks', 'for new solves'], stack: 'Next.js, TypeScript, Postgres' },
     { name: 'portfolio', fill: '#C9B6FF', lines: ['My experience and', 'projects, with screens and', 'a way to reach me.'], big: 'gitanshu.me', bigSize: 50, note: [], stack: 'React, Vite' },
   ]
