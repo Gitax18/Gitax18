@@ -8,14 +8,20 @@ I write backends in Go: APIs, job queues and LLM pipelines on Postgres. I build 
 
 ## Built
 
-<p align="center">
-  <a href="https://github.com/Gitax18/readmely"><img src="assets/project-readmely.svg" alt="readmely: paste a repo link, get a README, diagrams and context for AI tools" width="49%"></a>
-  <a href="https://github.com/Gitax18/tally"><img src="assets/project-tally.svg?v=2" alt="tally: self-hosted web analytics with no cookies and no stored IP addresses" width="49%"></a>
-  <a href="https://trackcode.gitanshu.me"><img src="assets/project-trackcode.svg" alt="trackcode: one DSA problem a day with friends, on a shared streak board" width="49%"></a>
-  <a href="https://gitanshu.me"><img src="assets/project-portfolio.svg" alt="portfolio: my experience and projects at gitanshu.me" width="49%"></a>
+<p>
+  <a href="https://github.com/Gitax18/woodshed"><img src="assets/project-woodshed.svg?v=3" alt="woodshed: lift the guitar out of a song and practise along with it" width="100%"></a>
+</p>
+<p>
+  <a href="https://github.com/Gitax18/readmely"><img src="assets/project-readmely.svg?v=3" alt="readmely: paste a repo link, get a README, diagrams and context for AI tools" width="100%"></a>
+</p>
+<p>
+  <a href="https://github.com/Gitax18/tally"><img src="assets/project-tally.svg?v=3" alt="tally: self-hosted web analytics with no cookies and no stored IP addresses" width="100%"></a>
+</p>
+<p>
+  <a href="https://trackcode.gitanshu.me"><img src="assets/project-trackcode.svg?v=3" alt="trackcode: one DSA problem a day with friends, on a shared streak board" width="100%"></a>
 </p>
 
-All four are live: [readmely](https://readmely.gitanshu.me), [tally](https://tally.gitanshu.me), [trackcode](https://trackcode.gitanshu.me) and [portfolio](https://gitanshu.me). Code is open for [readmely](https://github.com/Gitax18/readmely), [tally](https://github.com/Gitax18/tally) and [portfolio](https://github.com/Gitax18/Portfolio); trackcode's source is private.
+All four have a live site: [woodshed](https://woodshed.gitanshu.me), [readmely](https://readmely.gitanshu.me), [tally](https://tally.gitanshu.me) and [trackcode](https://trackcode.gitanshu.me). Woodshed itself runs on your own computer. Code is open for [woodshed](https://github.com/Gitax18/woodshed), [readmely](https://github.com/Gitax18/readmely) and [tally](https://github.com/Gitax18/tally); trackcode's source is private.
 
 ## Also built
 

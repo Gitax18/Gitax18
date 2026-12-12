@@ -1,5 +1,5 @@
 // Builds every SVG on the profile. Run: GH_TOKEN=$(gh auth token) node scripts/generate.mjs
-// --static redraws only the header and project tiles (no token needed).
+// --static redraws only the header and project rows (no token needed).
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const USER = 'Gitax18'
@@ -36,21 +36,20 @@ function staticArt() {
       text(32, 70, 42, 'Gitanshu Sankhla', { bold: true }) +
       text(808, 66, 22, 'Go backend and AI developer', { fill: MUTED, anchor: 'end' }))
 
-  const tiles = [
-    { name: 'readmely', fill: '#7CC8FF', lines: ['Paste a repo link. Get a', 'README, diagrams and', 'context for AI tools.'], big: '3', noteX: 56, note: ['outputs from', 'one repo link'], stack: 'Go, Python, Next.js, Postgres' },
-    { name: 'tally', fill: '#FFD23F', lines: ['Web analytics you host', 'yourself. No cookies,', 'no stored IP addresses.'], big: '807', noteX: 112, note: ['bytes of tracking', 'script, gzipped'], stack: 'Go, Postgres, Next.js' },
-    { name: 'trackcode', fill: '#5EE6A8', lines: ['One DSA problem a day', 'with friends, on a shared', 'streak board.'], big: '5 min', noteX: 178, note: ['between checks', 'for new solves'], stack: 'Next.js, TypeScript, Postgres' },
-    { name: 'portfolio', fill: '#C9B6FF', lines: ['My experience and', 'projects, with screens and', 'a way to reach me.'], big: 'gitanshu.me', bigSize: 50, note: [], stack: 'React, Vite' },
+  const rows = [
+    { name: 'woodshed', fill: '#FF9E8A', lines: ['Lift the guitar out of a song,', 'then practise along with it.'], big: '50%', note: 'slowest speed, same pitch', stack: 'Python, FastAPI, PyTorch, React' },
+    { name: 'readmely', fill: '#7CC8FF', lines: ['Paste a repo link. Get a README,', 'diagrams and context for AI tools.'], big: '3', note: 'outputs from one repo link', stack: 'Go, Python, Next.js, Postgres' },
+    { name: 'tally', fill: '#FFD23F', lines: ['Web analytics you host yourself.', 'No cookies, no stored IP addresses.'], big: '807', note: 'bytes of tracking script, gzipped', stack: 'Go, Postgres, Next.js' },
+    { name: 'trackcode', fill: '#5EE6A8', lines: ['One DSA problem a day with', 'friends, on a shared streak board.'], big: '5 min', note: 'between checks for new solves', stack: 'Next.js, TypeScript, Postgres' },
   ]
-  for (const t of tiles) {
-    save(`project-${t.name}`, 400, 340, `${t.name}: ${t.lines.join(' ')} ${[t.big, ...t.note].join(' ')}. ${t.stack}.`,
-      rect(0, 0, 400, 340, t.fill, 24) +
-        text(30, 62, 44, t.name, { bold: true }) +
-        t.lines.map((l, i) => text(30, 108 + i * 32, 25, l)).join('') +
-        text(30, 260, t.bigSize ?? 66, t.big, { bold: true }) +
-        t.note.map((l, i) => text(46 + t.noteX, 236 + i * 24, 19, l)).join('') +
-        rect(30, 282, 340, 2, INK, 1, ' opacity="0.25"') +
-        text(30, 314, 21, t.stack))
+  for (const r of rows) {
+    save(`project-${r.name}`, 840, 100, `${r.name}: ${r.lines.join(' ')} ${r.big} ${r.note}. ${r.stack}.`,
+      rect(0, 0, 840, 100, r.fill, 18) +
+        text(26, 48, 32, r.name, { bold: true }) +
+        text(26, 77, 14, r.stack) +
+        r.lines.map((l, i) => text(290, 44 + i * 26, 18, l)).join('') +
+        text(814, r.note ? 52 : 61, 32, r.big, { bold: true, anchor: 'end' }) +
+        (r.note ? text(814, 76, 14, r.note, { anchor: 'end' }) : ''))
   }
 
   for (const [name, label, fill] of [['portfolio', 'gitanshu.me', '#6D4AE0'], ['linkedin', 'LinkedIn', '#0A66C2']])
