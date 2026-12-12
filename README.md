@@ -10,7 +10,7 @@ I write backends in Go: APIs, job queues and LLM pipelines on Postgres. I build 
 
 <p align="center">
   <a href="https://github.com/Gitax18/readmely"><img src="assets/project-readmely.svg" alt="readmely: paste a repo link, get a README, diagrams and context for AI tools" width="49%"></a>
-  <a href="https://github.com/Gitax18/tally"><img src="assets/project-tally.svg" alt="tally: self-hosted web analytics with no cookies and no stored IP addresses" width="49%"></a>
+  <a href="https://github.com/Gitax18/tally"><img src="assets/project-tally.svg?v=2" alt="tally: self-hosted web analytics with no cookies and no stored IP addresses" width="49%"></a>
   <a href="https://trackcode.gitanshu.me"><img src="assets/project-trackcode.svg" alt="trackcode: one DSA problem a day with friends, on a shared streak board" width="49%"></a>
   <a href="https://gitanshu.me"><img src="assets/project-portfolio.svg" alt="portfolio: my experience and projects at gitanshu.me" width="49%"></a>
 </p>
