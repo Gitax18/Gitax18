@@ -6,7 +6,7 @@
 
 I write backends in Go: APIs, job queues and LLM pipelines on Postgres. I build products end to end, deploy them and keep them running. Everything below is that work.
 
-## Built
+# Featured projects
 
 <p>
   <a href="https://github.com/Gitax18/woodshed"><img src="assets/project-woodshed.svg?v=4" alt="woodshed: lift the guitar out of a song and practise along with it" width="100%"></a>
