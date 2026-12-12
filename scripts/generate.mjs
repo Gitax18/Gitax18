@@ -37,7 +37,7 @@ function staticArt() {
       text(808, 66, 22, 'Go backend and AI developer', { fill: MUTED, anchor: 'end' }))
 
   const rows = [
-    { name: 'woodshed', fill: '#FF9E8A', lines: ['Lift the guitar out of a song,', 'then practise along with it.'], big: '50%', note: 'slowest speed, same pitch', stack: 'Python, FastAPI, PyTorch, React' },
+    { name: 'woodshed', fill: '#FF9E8A', lines: ['Lift the guitar out of a song,', 'then practise along with it.'], big: '2 tracks', note: 'guitar and everything else', stack: 'Python, FastAPI, PyTorch, React' },
     { name: 'readmely', fill: '#7CC8FF', lines: ['Paste a repo link. Get a README,', 'diagrams and context for AI tools.'], big: '3', note: 'outputs from one repo link', stack: 'Go, Python, Next.js, Postgres' },
     { name: 'tally', fill: '#FFD23F', lines: ['Web analytics you host yourself.', 'No cookies, no stored IP addresses.'], big: '807', note: 'bytes of tracking script, gzipped', stack: 'Go, Postgres, Next.js' },
     { name: 'trackcode', fill: '#5EE6A8', lines: ['One DSA problem a day with', 'friends, on a shared streak board.'], big: '5 min', note: 'between checks for new solves', stack: 'Next.js, TypeScript, Postgres' },

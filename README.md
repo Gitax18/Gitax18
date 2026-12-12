@@ -9,7 +9,7 @@ I write backends in Go: APIs, job queues and LLM pipelines on Postgres. I build 
 ## Built
 
 <p>
-  <a href="https://github.com/Gitax18/woodshed"><img src="assets/project-woodshed.svg?v=3" alt="woodshed: lift the guitar out of a song and practise along with it" width="100%"></a>
+  <a href="https://github.com/Gitax18/woodshed"><img src="assets/project-woodshed.svg?v=4" alt="woodshed: lift the guitar out of a song and practise along with it" width="100%"></a>
 </p>
 <p>
   <a href="https://github.com/Gitax18/readmely"><img src="assets/project-readmely.svg?v=3" alt="readmely: paste a repo link, get a README, diagrams and context for AI tools" width="100%"></a>
